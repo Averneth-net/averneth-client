@@ -1,25 +1,25 @@
 # Phase 01 report
 
-Phase 01, originally validated as Averion Client `0.1.0-phase.1`, implements a profile-scoped feature runtime and its first gameplay feature. The HUD shows Averion Client branding and the running Minecraft version. It defaults to enabled. F8 toggles it during play and shows a short confirmation. The setting is stored in `<game directory>/config/averion-client.json`. Minecraft's Controls UI manages the mapping and stores remaps in `options.txt`. [Feature system](FEATURE_SYSTEM.md), [Configuration](CONFIGURATION.md).
+Phase 01, originally validated as Averneth Client `0.1.0-phase.1`, implements a profile-scoped feature runtime and its first gameplay feature. The HUD shows Averneth Client branding and the running Minecraft version. It defaults to enabled. F8 toggles it during play and shows a short confirmation. The setting is stored in `<game directory>/config/averneth-client.json`. Minecraft's Controls UI manages the mapping and stores remaps in `options.txt`. [Feature system](FEATURE_SYSTEM.md), [Configuration](CONFIGURATION.md).
 
 ## Architecture and changes
 
 - The Fabric entrypoint starts one runtime. A registry owns feature IDs and state, rejects duplicates and deactivates enabled features on shutdown. Only the HUD is registered.
 - The shared code targets the Java 8 API baseline. Minecraft 1.16.5 uses a Yarn-remapped jar and a matrix-stack HUD callback. Minecraft 26.3 uses a split client source set and the unobfuscated HUD element and graphics extraction APIs. Both use normal Fabric lifecycle and key registration hooks. [Architecture](ARCHITECTURE.md), [Version support](MULTI_VERSION_SUPPORT.md).
 - State changes and failures use a single, expiring in-world notice. Configuration uses Minecraft's existing Gson, a bounded file read, preservation of invalid and newer files, and a coalesced asynchronous atomic save. The runtime flushes pending writes on normal client exit.
-- Maven dependencies added per target are the matching Fabric API base, lifecycle, key registration and rendering modules. The 26.3 rendering module also brings Fabric's transitive access wideners. Fabric's public hooks supply these integrations without adding Averion mixins. The tested installation uses the exact upstream Fabric API release alongside Averion. The Averion jars contain no bundled Fabric API. No dependencies were removed.
+- Maven dependencies added per target are the matching Fabric API base, lifecycle, key registration and rendering modules. The 26.3 rendering module also brings Fabric's transitive access wideners. Fabric's public hooks supply these integrations without adding Averneth mixins. The tested installation uses the exact upstream Fabric API release alongside Averneth. The Averneth jars contain no bundled Fabric API. No dependencies were removed.
 
 | Path | Change |
 | --- | --- |
-| `shared/src/client/java/dev/averion/client/AverionClient.java` | Guarded bootstrap and runtime setup |
-| `shared/src/client/java/dev/averion/client/{ClientRuntime,Feature,FeatureRegistry,HudFeature,HudText,KeyBindings,Notifications,SettingsStore}.java` | Shared lifecycle and feature implementation |
-| `targets/1.16.5/src/main/java/dev/averion/client/ClientHooks.java`, `targets/26.3/src/client/java/dev/averion/client/ClientHooks.java` | Minecraft version adapters |
-| `shared/src/main/resources/fabric.mod.json`, `shared/src/main/resources/assets/averion_client/lang/en_us.json` | Runtime module predicates and Controls labels |
+| `shared/src/client/java/dev/averneth/client/AvernethClient.java` | Guarded bootstrap and runtime setup |
+| `shared/src/client/java/dev/averneth/client/{ClientRuntime,Feature,FeatureRegistry,HudFeature,HudText,KeyBindings,Notifications,SettingsStore}.java` | Shared lifecycle and feature implementation |
+| `targets/1.16.5/src/main/java/dev/averneth/client/ClientHooks.java`, `targets/26.3/src/client/java/dev/averneth/client/ClientHooks.java` | Minecraft version adapters |
+| `shared/src/main/resources/fabric.mod.json`, `shared/src/main/resources/assets/averneth_client/lang/en_us.json` | Runtime module predicates and Controls labels |
 | `gradle.properties`, `gradle/client-target.gradle`, `targets/*/build.gradle`, `targets/*/gradle.lockfile` | Phase version, module pins and package checks |
-| `shared/src/test/java/dev/averion/client/{ClientRuntime,FeatureRegistry,KeyBindings,Notifications,SettingsStore}Test.java` | Behavior and persistence tests |
+| `shared/src/test/java/dev/averneth/client/{ClientRuntime,FeatureRegistry,KeyBindings,Notifications,SettingsStore}Test.java` | Behavior and persistence tests |
 | `README.md`, `docs/ARCHITECTURE.md`, `docs/MULTI_VERSION_SUPPORT.md`, `docs/FEATURE_SYSTEM.md`, `docs/CONFIGURATION.md`, `docs/PHASE_01_REPORT.md` | Setup, current runtime decisions and verification |
 
-Phase 00's Gradle, Loom, Loader, mappings, bytecode targets and CI workflow still apply. Current production jars use the Minecraft target in the filename and carry Averion version `0.1.0` in mod metadata. The synthetic release manifest shows the current names and pins the matching upstream Fabric API file per target. The legacy bundle's root Fabric mod ID is `fabric` and the modern bundle uses `fabric-api`. [Launcher manifest contract](LAUNCHER_INTEGRATION.md).
+Phase 00's Gradle, Loom, Loader, mappings, bytecode targets and CI workflow still apply. Current production jars use the Minecraft target in the filename and carry Averneth version `0.1.0` in mod metadata. The synthetic release manifest shows the current names and pins the matching upstream Fabric API file per target. The legacy bundle's root Fabric mod ID is `fabric` and the modern bundle uses `fabric-api`. [Launcher manifest contract](LAUNCHER_INTEGRATION.md).
 
 ## Target requirements
 
@@ -35,14 +35,14 @@ Gradle and JUnit use JDK 25 for both targets. Both game profiles require Fabric 
 The host ran Omarchy Linux x86-64 with Corretto 25.0.5.1. From the project root with `JAVA_HOME` set to an installed JDK 25, use these commands to repeat the build checks. Run the online build first to populate the Gradle cache.
 
 ```sh
-./gradlew --no-daemon --console=plain -PaverionTarget=1.16.5,26.3 build
+./gradlew --no-daemon --console=plain -PavernethTarget=1.16.5,26.3 build
 artifact_hashes="$(mktemp)"
-sha256sum targets/1.16.5/build/libs/averion-client-1.16.5.jar \
-  targets/26.3/build/libs/averion-client-26.3.jar > "$artifact_hashes"
-./gradlew --no-daemon --offline --console=plain --max-workers=4 --rerun-tasks -PaverionTarget=1.16.5,26.3 build
+sha256sum targets/1.16.5/build/libs/averneth-client-1.16.5.jar \
+  targets/26.3/build/libs/averneth-client-26.3.jar > "$artifact_hashes"
+./gradlew --no-daemon --offline --console=plain --max-workers=4 --rerun-tasks -PavernethTarget=1.16.5,26.3 build
 sha256sum -c "$artifact_hashes"
-./gradlew --no-daemon --offline --console=plain --max-workers=4 -PaverionTarget=1.16.5 build
-./gradlew --no-daemon --offline --console=plain --max-workers=4 -PaverionTarget=26.3 build
+./gradlew --no-daemon --offline --console=plain --max-workers=4 -PavernethTarget=1.16.5 build
+./gradlew --no-daemon --offline --console=plain --max-workers=4 -PavernethTarget=26.3 build
 actionlint -color=false .github/workflows/ci.yml
 ```
 
@@ -56,11 +56,11 @@ The initial compile exposed the 26.3 screen accessors on `Minecraft.gui` and an 
 
 ## Packaged runtime verification
 
-The launch harness installed the built jar and the corresponding SHA-512-verified Modrinth Fabric API release in isolated test profiles. It used Fabric Loader 0.20.1 and official Minecraft game data under Xvfb with software OpenGL. The test profiles used a local placeholder account and non-audio default-locale assets. The game JVMs were Corretto 8.514.01.1 for 1.16.5 and Corretto 25.0.5.1 for 26.3. Log output from both packaged artifacts included Averion initialization.
+The launch harness installed the built jar and the corresponding SHA-512-verified Modrinth Fabric API release in isolated test profiles. It used Fabric Loader 0.20.1 and official Minecraft game data under Xvfb with software OpenGL. The test profiles used a local placeholder account and non-audio default-locale assets. The game JVMs were Corretto 8.514.01.1 for 1.16.5 and Corretto 25.0.5.1 for 26.3. Log output from both packaged artifacts included Averneth initialization.
 
 The local launch and interaction scripts were specific to the verification environment. To repeat the gameplay checks, install the built jar and matching Fabric API in an isolated profile for each target. Join a single-player world, toggle the HUD with F8, test F1 and pause behavior, then disable the HUD and rebind its toggle in Controls. Quit normally, reopen the same profile and world, and check that the HUD is still disabled and the remapped key enables it.
 
-The interaction logs and captures were collected with X11 input and window capture on the isolated profiles. Both clients rendered their own Minecraft version in a local world, showed enable and disable notices, and hid the Averion HUD in the pause menu. F8 in that menu left the setting unchanged. Separate captures confirmed that F1 hid and restored the Averion and vanilla HUDs.
+The interaction logs and captures were collected with X11 input and window capture on the isolated profiles. Both clients rendered their own Minecraft version in a local world, showed enable and disable notices, and hid the Averneth HUD in the pause menu. F8 in that menu left the setting unchanged. Separate captures confirmed that F1 hid and restored the Averneth and vanilla HUDs.
 
 | Target | World and key checks | Restart |
 | --- | --- | --- |

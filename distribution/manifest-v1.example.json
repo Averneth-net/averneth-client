@@ -9,8 +9,8 @@
       "javaMajor": 8,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.16.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.16.jar",
+        "fileName": "averneth-client-1.16.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.16.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -35,8 +35,8 @@
       "javaMajor": 8,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.16.1.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.16.1.jar",
+        "fileName": "averneth-client-1.16.1.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.16.1.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -61,8 +61,8 @@
       "javaMajor": 8,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.16.2.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.16.2.jar",
+        "fileName": "averneth-client-1.16.2.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.16.2.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -87,8 +87,8 @@
       "javaMajor": 8,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.16.3.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.16.3.jar",
+        "fileName": "averneth-client-1.16.3.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.16.3.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -113,8 +113,8 @@
       "javaMajor": 8,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.16.4.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.16.4.jar",
+        "fileName": "averneth-client-1.16.4.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.16.4.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -139,8 +139,8 @@
       "javaMajor": 8,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.16.5.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.16.5.jar",
+        "fileName": "averneth-client-1.16.5.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.16.5.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -165,8 +165,8 @@
       "javaMajor": 16,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.17.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.17.jar",
+        "fileName": "averneth-client-1.17.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.17.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -191,8 +191,8 @@
       "javaMajor": 16,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.17.1.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.17.1.jar",
+        "fileName": "averneth-client-1.17.1.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.17.1.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -217,8 +217,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.18.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.18.jar",
+        "fileName": "averneth-client-1.18.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.18.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -243,8 +243,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.18.1.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.18.1.jar",
+        "fileName": "averneth-client-1.18.1.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.18.1.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -269,8 +269,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.18.2.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.18.2.jar",
+        "fileName": "averneth-client-1.18.2.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.18.2.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -295,8 +295,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.19.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.19.jar",
+        "fileName": "averneth-client-1.19.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.19.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -321,8 +321,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.19.1.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.19.1.jar",
+        "fileName": "averneth-client-1.19.1.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.19.1.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -347,8 +347,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.19.2.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.19.2.jar",
+        "fileName": "averneth-client-1.19.2.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.19.2.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -373,8 +373,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.19.3.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.19.3.jar",
+        "fileName": "averneth-client-1.19.3.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.19.3.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -399,8 +399,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.19.4.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.19.4.jar",
+        "fileName": "averneth-client-1.19.4.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.19.4.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -425,8 +425,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.20.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.20.jar",
+        "fileName": "averneth-client-1.20.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.20.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -451,8 +451,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.20.1.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.20.1.jar",
+        "fileName": "averneth-client-1.20.1.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.20.1.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -477,8 +477,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.20.2.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.20.2.jar",
+        "fileName": "averneth-client-1.20.2.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.20.2.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -503,8 +503,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.20.3.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.20.3.jar",
+        "fileName": "averneth-client-1.20.3.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.20.3.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -529,8 +529,8 @@
       "javaMajor": 17,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.20.4.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.20.4.jar",
+        "fileName": "averneth-client-1.20.4.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.20.4.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -555,8 +555,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.20.5.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.20.5.jar",
+        "fileName": "averneth-client-1.20.5.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.20.5.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -581,8 +581,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.20.6.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.20.6.jar",
+        "fileName": "averneth-client-1.20.6.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.20.6.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -607,8 +607,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.jar",
+        "fileName": "averneth-client-1.21.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -633,8 +633,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.1.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.1.jar",
+        "fileName": "averneth-client-1.21.1.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.1.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -659,8 +659,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.2.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.2.jar",
+        "fileName": "averneth-client-1.21.2.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.2.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -685,8 +685,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.3.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.3.jar",
+        "fileName": "averneth-client-1.21.3.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.3.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -711,8 +711,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.4.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.4.jar",
+        "fileName": "averneth-client-1.21.4.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.4.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -737,8 +737,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.5.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.5.jar",
+        "fileName": "averneth-client-1.21.5.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.5.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -763,8 +763,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.6.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.6.jar",
+        "fileName": "averneth-client-1.21.6.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.6.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -789,8 +789,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.7.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.7.jar",
+        "fileName": "averneth-client-1.21.7.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.7.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -815,8 +815,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.8.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.8.jar",
+        "fileName": "averneth-client-1.21.8.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.8.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -841,8 +841,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.9.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.9.jar",
+        "fileName": "averneth-client-1.21.9.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.9.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -867,8 +867,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.10.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.10.jar",
+        "fileName": "averneth-client-1.21.10.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.10.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -893,8 +893,8 @@
       "javaMajor": 21,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-1.21.11.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-1.21.11.jar",
+        "fileName": "averneth-client-1.21.11.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-1.21.11.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -919,8 +919,8 @@
       "javaMajor": 25,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-26.1.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-26.1.jar",
+        "fileName": "averneth-client-26.1.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-26.1.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -945,8 +945,8 @@
       "javaMajor": 25,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-26.1.1.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-26.1.1.jar",
+        "fileName": "averneth-client-26.1.1.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-26.1.1.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -971,8 +971,8 @@
       "javaMajor": 25,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-26.1.2.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-26.1.2.jar",
+        "fileName": "averneth-client-26.1.2.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-26.1.2.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -997,8 +997,8 @@
       "javaMajor": 25,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-26.2.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-26.2.jar",
+        "fileName": "averneth-client-26.2.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-26.2.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },
@@ -1023,8 +1023,8 @@
       "javaMajor": 25,
       "fabricLoaderVersion": "0.20.1",
       "artifact": {
-        "fileName": "averion-client-26.3.jar",
-        "url": "https://github.com/MrGodzilla38/averion-client/releases/download/v0.1.0/averion-client-26.3.jar",
+        "fileName": "averneth-client-26.3.jar",
+        "url": "https://github.com/Averneth-net/averneth-client/releases/download/v0.1.0/averneth-client-26.3.jar",
         "size": 1,
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
       },

@@ -35,7 +35,7 @@ Production jars and their pinned Fabric API bundles ran in isolated single-playe
 
 Follow-up runs on 26.3 confirmed that Right Shift opens ClickGUI and the editor opens from the left sidebar below the HUD category. The editor omitted the disabled FPS counter. Deleting the last enabled element showed the empty state. Esc discarded the deletion. Saving disabled the element, and re-enabling it from its module card restored it in the editor.
 
-F8 toggled the branding separately from the FPS counter during gameplay and left the saved state alone inside the editor. On 26.3, F1 hid the vanilla HUD and both Averion elements.
+F8 toggled the branding separately from the FPS counter during gameplay and left the saved state alone inside the editor. On 26.3, F1 hid the vanilla HUD and both Averneth elements.
 
 To reproduce, install the relevant production jar and catalog-pinned Fabric API in an isolated profile. Join a local world, open ClickGUI and start the HUD Editor. Move and scale enabled elements, delete one from the draft, save, and return to gameplay. Resize the window with an element anchored to an edge, exercise F8 and F1, then quit normally and reopen the same profile.
 

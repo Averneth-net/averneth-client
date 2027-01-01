@@ -7,14 +7,14 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'averion-client'
+rootProject.name = 'averneth-client'
 def catalog = new JsonSlurper().parse(file('gradle/minecraft-targets.json'))
-def requestedTargets = providers.gradleProperty('averionTarget').orNull
+def requestedTargets = providers.gradleProperty('avernethTarget').orNull
 def enabledTargets = requestedTargets == null ? catalog.keySet() : requestedTargets.split(',', -1).collect {
     it.trim() == '1.16.0' ? '1.16' : it.trim()
 }
 def unknownTargets = enabledTargets.findAll { !catalog.containsKey(it) }
 if (!unknownTargets.isEmpty()) {
-    throw new GradleException("Unknown Averion targets: ${unknownTargets}")
+    throw new GradleException("Unknown Averneth targets: ${unknownTargets}")
 }
 enabledTargets.unique(false).each { include "targets:${it}" }

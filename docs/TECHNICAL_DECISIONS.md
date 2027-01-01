@@ -13,6 +13,6 @@ Sources for these decisions include [Fabric Loom](https://docs.fabricmc.net/deve
 
 ## Decisions for the project owner
 
-- Select the Averion Client license and decide who may distribute or modify it. Phase 00 grants no project license. Establish contribution terms before inviting outside contributions.
+- Select the Averneth Client license and decide who may distribute or modify it. Phase 00 grants no project license. Establish contribution terms before inviting outside contributions.
 - Confirm the official release repository and visibility, release approvers and signing-key custody and recovery. The provided GitHub path could not be read anonymously during Phase 00. Publishing also needs launcher-side verification and a private signing key kept outside artifacts.
-- Approve any redistribution, fork or bundled preset of third-party mods after reviewing the exact version's license and upstream terms. The default architecture uses direct downloads from upstream and ships Averion artifacts only.
+- Approve any redistribution, fork or bundled preset of third-party mods after reviewing the exact version's license and upstream terms. The default architecture uses direct downloads from upstream and ships Averneth artifacts only.

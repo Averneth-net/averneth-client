@@ -1,6 +1,6 @@
 # Minecraft version support
 
-The inventory includes all 40 entries that Mojang marks as stable releases from `1.16` through `26.3`, inclusive. Mojang's ID for the first release is `1.16`. This is also the Yarn, launcher and jar filename ID. Gradle accepts `-PaverionTarget=1.16.0` as an alias. [Mojang release index and per-version metadata](https://piston-meta.mojang.com/mc/game/version_manifest_v2.json).
+The inventory includes all 40 entries that Mojang marks as stable releases from `1.16` through `26.3`, inclusive. Mojang's ID for the first release is `1.16`. This is also the Yarn, launcher and jar filename ID. Gradle accepts `-PavernethTarget=1.16.0` as an alias. [Mojang release index and per-version metadata](https://piston-meta.mojang.com/mc/game/version_manifest_v2.json).
 
 ## Build and compatibility matrix
 
@@ -57,13 +57,13 @@ All 40 targets passed local Gradle builds, production JAR checks, and 21 shared 
 
 - **1.16–1.19.4** uses the Fabric matrix-stack HUD callback. Older Yarn builds use a different keybinding package. The first release uses Fabric's v0 client tick event and a client-stop mixin to flush settings because its API bundle has no v1 stopping event.
 - **1.20–1.21.5** uses the DrawContext HUD callback. Starting in 1.20.2, debug visibility comes from Minecraft's debug HUD.
-- **1.21.6–1.21.11** registers a Fabric HUD layer. Starting in 1.21.9, the Averion Controls entry uses an identified keybinding category.
+- **1.21.6–1.21.11** registers a Fabric HUD layer. Starting in 1.21.9, the Averneth Controls entry uses an identified keybinding category.
 - **26.1–26.3** uses unobfuscated game names and GuiGraphicsExtractor. Starting in 26.2, screen and overlay state come from Minecraft's `Gui` object. [Fabric HUD registry](https://maven.fabricmc.net/docs/fabric-api-0.129.0%2B1.21.7/net/fabricmc/fabric/api/client/rendering/v1/hud/HudElementRegistry.html), [Fabric mapping transition](https://fabricmc.net/2026/03/14/261.html), [Fabric 26.2 GUI changes](https://fabricmc.net/2026/06/15/262.html).
 
 ClickGUI uses a native screen on every target. The canvas adapters cover MatrixStack through 1.19.4, DrawContext from 1.20 through 1.21.11, and GuiGraphicsExtractor from 26.1 onward. The Yarn input adapters handle primitive callbacks through 1.21.8 and event objects from 1.21.9. The unobfuscated adapter uses Minecraft's own key and button constants to handle 26.3's switch to SDL input.
 
-Gradle compiles the shared ClickGUI and HUD layout, input actions, notifications, settings, and lifecycle state for every target. Targets through 1.21.11 use Loom's remapping plugin and produce intermediary production jars. Starting in 26.1, targets use Loom's unobfuscated plugin and produce native-name jars. Every production file is named `averion-client-<minecraftId>.jar` and carries the exact Minecraft dependency and the independent Averion release version.
+Gradle compiles the shared ClickGUI and HUD layout, input actions, notifications, settings, and lifecycle state for every target. Targets through 1.21.11 use Loom's remapping plugin and produce intermediary production jars. Starting in 26.1, targets use Loom's unobfuscated plugin and produce native-name jars. Every production file is named `averneth-client-<minecraftId>.jar` and carries the exact Minecraft dependency and the independent Averneth release version.
 
 ## Repeating verification
 
-Use `./gradlew -PaverionTarget=<minecraftId> build` for one release. A comma-separated list selects a batch of independent targets. Each build runs the shared JUnit suite and validates its production jar's metadata, filename and bytecode. Run the packaged game on the Java version in the matrix to verify rendering, F8, Controls remapping, and persistence. Historical full gameplay runs are recorded in the [Phase 01 report](PHASE_01_REPORT.md).
+Use `./gradlew -PavernethTarget=<minecraftId> build` for one release. A comma-separated list selects a batch of independent targets. Each build runs the shared JUnit suite and validates its production jar's metadata, filename and bytecode. Run the packaged game on the Java version in the matrix to verify rendering, F8, Controls remapping, and persistence. Historical full gameplay runs are recorded in the [Phase 01 report](PHASE_01_REPORT.md).

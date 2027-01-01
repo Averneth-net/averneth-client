@@ -36,7 +36,7 @@ jobs:
               target = targets[game]
               assert target["javaMajor"] == profile["java"], game
               assert target["fabricLoaderVersion"] == profile["loader"], game
-              assert target["artifact"]["fileName"] == f"averion-client-{game}.jar", game
+              assert target["artifact"]["fileName"] == f"averneth-client-{game}.jar", game
               assert any(
                   dep["versionId"] == profile["modrinthVersion"]
                   for dep in target["requiredDependencies"]
@@ -67,4 +67,4 @@ jobs:
       - name: Check formatting, test and build
         env:
           MINECRAFT_TARGET: ${{ matrix.minecraft }}
-        run: ./gradlew --no-daemon --console=plain "-PaverionTarget=$MINECRAFT_TARGET" build
+        run: ./gradlew --no-daemon --console=plain "-PavernethTarget=$MINECRAFT_TARGET" build

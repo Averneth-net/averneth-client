@@ -1,6 +1,6 @@
 # Phase 02 report
 
-Right Shift opens Averion's native ClickGUI during active gameplay. A second press and release, Esc, or the close button returns to the game. The screen shows categories with registered features, supports registry-wide search and scrolls each column independently. The initial release registered the branding HUD. The subsequent card layout adds a separately configurable FPS counter. Its enable switch and four settings change the live feature, and F8 continues to toggle it during play. [Feature system](FEATURE_SYSTEM.md), [Configuration](CONFIGURATION.md).
+Right Shift opens Averneth's native ClickGUI during active gameplay. A second press and release, Esc, or the close button returns to the game. The screen shows categories with registered features, supports registry-wide search and scrolls each column independently. The initial release registered the branding HUD. The subsequent card layout adds a separately configurable FPS counter. Its enable switch and four settings change the live feature, and F8 continues to toggle it during play. [Feature system](FEATURE_SYSTEM.md), [Configuration](CONFIGURATION.md).
 
 | Area | Changes |
 | --- | --- |
@@ -22,7 +22,7 @@ Packaged Fabric profiles ran in local single-player worlds on Linux using Xvfb a
 
 Runtime checks caught differences in SDL button numbering and Yarn shortcut character delivery. The corrected jars were tested again. The other 38 targets received build and automated test coverage. Multiplayer, other operating systems, and hardware graphics backends were outside the runtime checks.
 
-To reproduce the game checks, install `averion-client-<minecraftId>.jar` and the pinned Fabric API in an isolated profile with the target's declared Java runtime. Join a local world and exercise Right Shift, a held opening press, feature selection, search, setting edits, mouse-wheel scrolling, window resize, and F8 with the screen open and closed. Quit normally and reopen the same profile to verify the values persisted. Confirm the two bindings appear under Averion Client in Controls.
+To reproduce the game checks, install `averneth-client-<minecraftId>.jar` and the pinned Fabric API in an isolated profile with the target's declared Java runtime. Join a local world and exercise Right Shift, a held opening press, feature selection, search, setting edits, mouse-wheel scrolling, window resize, and F8 with the screen open and closed. Quit normally and reopen the same profile to verify the values persisted. Confirm the two bindings appear under Averneth Client in Controls.
 
 ## Scope
 

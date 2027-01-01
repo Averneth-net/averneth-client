@@ -40,12 +40,12 @@ mkdir -p -- "$output_dir"
 
 while IFS= read -r version; do
     printf '\nMinecraft %s derleniyor…\n' "$version"
-    if ! ./gradlew "$@" "-PaverionTarget=$version" ":targets:$version:build" </dev/null; then
+    if ! ./gradlew "$@" "-PavernethTarget=$version" ":targets:$version:build" </dev/null; then
         printf 'Minecraft %s derlenemedi.\n' "$version" >&2
         exit 1
     fi
 
-    jar_name="averion-client-$version.jar"
+    jar_name="averneth-client-$version.jar"
     cp -- "targets/$version/build/libs/$jar_name" "$output_dir/$jar_name"
 done <<< "$versions"
 

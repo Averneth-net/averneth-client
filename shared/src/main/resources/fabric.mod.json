@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "id": "averion_client",
+  "id": "averneth_client",
   "version": "${clientVersion}",
-  "name": "Averion Client",
-  "description": "The client-side component of the Averion ecosystem.",
+  "name": "Averneth Client",
+  "description": "The client-side component of the Averneth ecosystem.",
   "contact": {
-    "sources": "https://github.com/MrGodzilla38/averion-client"
+    "sources": "https://github.com/Averneth-net/averneth-client"
   },
   "environment": "client",
   "entrypoints": {
-    "client": ["dev.averion.client.AverionClient"]
+    "client": ["dev.averneth.client.AvernethClient"]
   },
   "mixins": [],
   "depends": {

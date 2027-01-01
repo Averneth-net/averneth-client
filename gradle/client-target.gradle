@@ -10,10 +10,10 @@ def fabricKeyModule = usesMappings ? 'fabric-key-binding-api-v1' : 'fabric-key-m
 def legacyLifecycle = targetAdapters.contains('lifecycle-v0')
 def lifecycleModule = legacyLifecycle ? 'fabric-events-lifecycle-v0' : 'fabric-lifecycle-events-v1'
 def splitSources = splitClientSources
-def clientVersion = providers.gradleProperty('averionVersion').get()
-def productionJarName = "averion-client-${targetMinecraft}.jar"
+def clientVersion = providers.gradleProperty('avernethVersion').get()
+def productionJarName = "averneth-client-${targetMinecraft}.jar"
 
-group = 'dev.averion'
+group = 'dev.averneth'
 version = clientVersion
 
 repositories {
@@ -26,7 +26,7 @@ loom {
     }
 
     mods {
-        averion_client {
+        averneth_client {
             sourceSet sourceSets.main
             if (splitSources) {
                 sourceSet sourceSets.client
@@ -132,7 +132,7 @@ tasks.named('processResources') {
     filesMatching('fabric.mod.json') {
         if (legacyLifecycle) {
             filter { String line ->
-                line == '  "mixins": [],' ? '  "mixins": ["averion_client.1.16.mixins.json"],' : line
+                line == '  "mixins": [],' ? '  "mixins": ["averneth_client.1.16.mixins.json"],' : line
             }
         }
         expand(metadata)
@@ -140,7 +140,7 @@ tasks.named('processResources') {
 }
 
 tasks.withType(AbstractArchiveTask).configureEach {
-    archiveBaseName = 'averion-client'
+    archiveBaseName = 'averneth-client'
     archiveVersion = "$clientVersion-mc$targetMinecraft"
     preserveFileTimestamps = false
     reproducibleFileOrder = true
@@ -149,8 +149,8 @@ tasks.withType(AbstractArchiveTask).configureEach {
 def removeLegacyJars = tasks.register('removeLegacyJars', Delete) {
     delete layout.buildDirectory.map { directory ->
         directory.asFileTree.matching {
-            include "libs/averion-client-*-phase.*-mc${targetMinecraft}.jar"
-            include "devlibs/averion-client-*-phase.*-mc${targetMinecraft}-dev.jar"
+            include "libs/averneth-client-*-phase.*-mc${targetMinecraft}.jar"
+            include "devlibs/averneth-client-*-phase.*-mc${targetMinecraft}-dev.jar"
         }
     }
 }
@@ -178,24 +178,24 @@ tasks.register('verifyClientJar') {
             def metadata = zip.getInputStream(metadataEntry).withCloseable { stream ->
                 new JsonSlurper().parse(stream)
             }
-            assert metadata.id == 'averion_client'
+            assert metadata.id == 'averneth_client'
             assert metadata.schemaVersion == 1
             assert metadata.environment == 'client'
             assert metadata.version == clientVersion
             assert metadata.depends == runtimeDependencies
-            assert zip.getEntry('dev/averion/client/ClientHooks.class') != null
-            assert zip.getEntry('assets/averion_client/lang/en_us.json') != null
+            assert zip.getEntry('dev/averneth/client/ClientHooks.class') != null
+            assert zip.getEntry('assets/averneth_client/lang/en_us.json') != null
             assert metadata.jars == null
-            assert metadata.mixins == (legacyLifecycle ? ['averion_client.1.16.mixins.json'] : [])
+            assert metadata.mixins == (legacyLifecycle ? ['averneth_client.1.16.mixins.json'] : [])
             if (legacyLifecycle) {
-                assert zip.getEntry('averion_client.1.16.mixins.json') != null
-                assert zip.getEntry('dev/averion/client/mixin/LegacyClientStopMixin.class') != null
+                assert zip.getEntry('averneth_client.1.16.mixins.json') != null
+                assert zip.getEntry('dev/averneth/client/mixin/LegacyClientStopMixin.class') != null
             }
-            def entrypoint = 'dev.averion.client.AverionClient'
+            def entrypoint = 'dev.averneth.client.AvernethClient'
             assert metadata.entrypoints == [client: [entrypoint]]
             assert zip.getEntry(entrypoint.replace('.', '/') + '.class') != null
             zip.entries().findAll { it.name.endsWith('.class') }.each { entry ->
-                assert entry.name.startsWith('dev/averion/client/')
+                assert entry.name.startsWith('dev/averneth/client/')
                 new DataInputStream(zip.getInputStream(entry)).withCloseable { stream ->
                     assert Integer.toUnsignedLong(stream.readInt()) == 0xCAFEBABEL
                     stream.readUnsignedShort()

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Averion Client release manifest v1",
+  "title": "Averneth Client release manifest v1",
   "type": "object",
   "additionalProperties": false,
   "required": ["schemaVersion", "clientVersion", "channel", "sequence", "targets"],
@@ -39,7 +39,7 @@
         "artifact": {
           "$ref": "#/$defs/file",
           "properties": {
-            "fileName": { "pattern": "^averion-client-[0-9]+(\\.[0-9]+){1,2}\\.jar$" }
+            "fileName": { "pattern": "^averneth-client-[0-9]+(\\.[0-9]+){1,2}\\.jar$" }
           }
         },
         "requiredDependencies": {

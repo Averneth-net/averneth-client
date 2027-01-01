@@ -15,7 +15,7 @@ def projectTextFiles = fileTree(rootDir) {
 
 tasks.register('checkFormatting') {
     group = 'verification'
-    description = 'Checks Averion source and metadata for consistent whitespace.'
+    description = 'Checks Averneth source and metadata for consistent whitespace.'
     inputs.files(projectTextFiles)
     doLast {
         def violations = []

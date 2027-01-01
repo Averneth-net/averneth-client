@@ -1,12 +1,12 @@
 # Optimization strategy
 
-Averion-owned optimizations target measured costs in features Averion controls. Keep hot callbacks allocation-light, defer disk and network work off the game thread, and invalidate caches explicitly. Benchmark a fixed world, route, settings, hardware and JVM against vanilla Fabric plus Averion. Compare frame-time percentiles, tick cost and memory after a warm-up. Recheck visual correctness as well as throughput.
+Averneth-owned optimizations target measured costs in features Averneth controls. Keep hot callbacks allocation-light, defer disk and network work off the game thread, and invalidate caches explicitly. Benchmark a fixed world, route, settings, hardware and JVM against vanilla Fabric plus Averneth. Compare frame-time percentiles, tick cost and memory after a warm-up. Recheck visual correctness as well as throughput.
 
-An optional upstream integration is an exact tested combination in a launcher profile with client-side capability detection when Averion needs it. User-installed mods remain user-owned. Required dependencies are exact build requirements listed in the jar and release manifest. Phase 00 has no optimizer dependency or curated preset.
+An optional upstream integration is an exact tested combination in a launcher profile with client-side capability detection when Averneth needs it. User-installed mods remain user-owned. Required dependencies are exact build requirements listed in the jar and release manifest. Phase 00 has no optimizer dependency or curated preset.
 
 ## Candidate evidence
 
-The versions below are examples observed in Modrinth's Fabric-filtered catalog on 2026-11-18. Requirements come from selected jar metadata, except legacy Lithium, which uses the tagged source metadata. They establish availability and declared constraints. Actual compatibility with Averion, other candidates and graphics backends requires runtime testing.
+The versions below are examples observed in Modrinth's Fabric-filtered catalog on 2026-11-18. Requirements come from selected jar metadata, except legacy Lithium, which uses the tagged source metadata. They establish availability and declared constraints. Actual compatibility with Averneth, other candidates and graphics backends requires runtime testing.
 
 | Candidate | Fabric examples and dependencies | Purpose and sides | Licensing and conflicts |
 | --- | --- | --- | --- |

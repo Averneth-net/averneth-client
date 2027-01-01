@@ -1,6 +1,6 @@
 # Client configuration
 
-Averion stores its settings in `averion-client.json` under Fabric Loader's per-profile configuration directory. A standard game profile uses `<game directory>/config/averion-client.json`. The file is UTF-8 JSON.
+Averneth stores its settings in `averneth-client.json` under Fabric Loader's per-profile configuration directory. A standard game profile uses `<game directory>/config/averneth-client.json`. The file is UTF-8 JSON.
 
 ```json
 {
@@ -49,7 +49,7 @@ Missing or invalid placement fields fall back individually to the element's defa
 
 The runtime reads the file once at initialization. A toggle or setting edit changes the live feature immediately. **Save & back** applies all editor changes together. Both paths schedule a snapshot on one worker after a short delay. Quick changes replace pending writes, so the latest setting wins. A write stages a temporary file beside the configuration and atomically replaces the original. A failed write leaves the previous file in place and is logged. Normal shutdown waits up to three seconds for the writer.
 
-Malformed JSON, invalid UTF-8 and invalid schema headers or `hudEnabled` values cause Averion to copy the original to `averion-client.invalid-<uuid>.json` and generate defaults. If the backup fails, Averion leaves the original in place and uses session-only defaults. It also uses session-only defaults for unsupported schema versions, unreadable files, nonregular paths or files above 64 KiB. Gameplay remains available and toggles still affect the current session. An in-game notice and the log indicate a session-only toggle or save failure.
+Malformed JSON, invalid UTF-8 and invalid schema headers or `hudEnabled` values cause Averneth to copy the original to `averneth-client.invalid-<uuid>.json` and generate defaults. If the backup fails, Averneth leaves the original in place and uses session-only defaults. It also uses session-only defaults for unsupported schema versions, unreadable files, nonregular paths or files above 64 KiB. Gameplay remains available and toggles still affect the current session. An in-game notice and the log indicate a session-only toggle or save failure.
 
 Unknown root, feature, setting and placement keys in schema 1 survive normal writes. Future migrations should read and validate the old schema, preserve the original before any incompatible conversion, and write the new schema atomically after validation. A client that does not understand the new schema leaves it intact. Keep a single active game process per game directory when sharing configuration. Concurrent clients can overwrite each other's latest choice.
 
